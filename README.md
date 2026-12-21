@@ -5,11 +5,11 @@
 </p>
 
 <h3 align="center">Computer Science and Information · HUS - VNU</h3>
-<p align="center">Hà Nội, Việt Nam</p>
+<p align="center">Hanoi, Vietnam</p>
 
 <p align="center">
-  ⚡ <b>Build → Test → Ship → Repeat</b><br/>
-  💡 Học bằng cách tự tay làm ra sản phẩm chạy được
+  Building software and AI applications, with a focus on Computer Vision.<br/>
+  Interested in turning models into reliable, usable products.
 </p>
 
 <h3 align="center">🛠️ Tech stack</h3>
@@ -44,12 +44,12 @@
 <h3 align="center">📊 GitHub stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nvndy27&custom_title=m0narch%27s+GitHub+Stats&show_icons=true&theme=tokyonight&hide_border=true" alt="Thống kê GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nvndy27&layout=compact&theme=tokyonight&hide_border=true" alt="Ngôn ngữ dùng nhiều" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nvndy27&custom_title=m0narch%27s+GitHub+Stats&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nvndy27&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=nvndy27&theme=tokyonight&hide_border=true" alt="Chuỗi ngày đóng góp" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=nvndy27&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 <p align="center">
