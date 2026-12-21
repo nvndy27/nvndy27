@@ -8,8 +8,8 @@
 <p align="center">Hà Nội, Việt Nam</p>
 
 <p align="center">
-  🔭 Đang làm: desktop workspace cho AI agent<br/>
-  🌱 Quan tâm: Computer Vision và ứng dụng AI
+  ⚡ <b>Build → Test → Ship → Repeat</b><br/>
+  💡 Học bằng cách tự tay làm ra sản phẩm chạy được
 </p>
 
 <h3 align="center">🛠️ Tech stack</h3>
