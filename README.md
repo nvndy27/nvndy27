@@ -1,24 +1,11 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=180&section=header&text=m0narch&fontSize=56&fontColor=ffffff&fontAlignY=36" alt="m0narch" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&color=70A5FD&center=true&vCenter=true&width=560&lines=Computer+Vision;AI+Application;Software+Development" alt="Computer Vision, AI Application, Software Development" />
+  <img width="100%" src="marquee.svg" alt="Computer Vision: Image Denoising, Image Deblurring, NAFNet, PyTorch, OpenCV, Model Inference. AI Application: AI Agents, Model Context Protocol, Browser Automation, Machine Translation, Genetic Algorithm. Develop: Full-stack Web, Desktop Apps, Mobile &amp; Flutter Web, REST API &amp; Auth, Realtime Chat, Database Design, Full-text Search" />
 </p>
 
 <h3 align="center">Computer Science and Information · HUS - VNU</h3>
 <p align="center">Hà Nội, Việt Nam</p>
-
-<table align="center">
-  <tr>
-    <th width="33%">👁️ Computer Vision</th>
-    <th width="33%">🤖 AI Application</th>
-    <th width="33%">💻 Software</th>
-  </tr>
-  <tr>
-    <td align="center">Image Denoising<br/>Image Deblurring<br/>Model Inference<br/>PyTorch · OpenCV</td>
-    <td align="center">AI Desktop Apps<br/>Model Context Protocol<br/>Browser Automation<br/>Genetic Algorithm</td>
-    <td align="center">Web &amp; Desktop Apps<br/>REST API &amp; Auth<br/>Database Design<br/>Full-text Search</td>
-  </tr>
-</table>
 
 <p align="center">
   🔭 Đang làm: desktop workspace cho AI agent<br/>
