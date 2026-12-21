@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=180&section=header&text=m0narch&fontSize=56&fontColor=ffffff&fontAlignY=36" alt="m0narch" />
+<img width="100%" src="banner.svg" alt="m0narch" />
 
 <p align="center">
   <img width="100%" src="marquee.svg" alt="Computer Vision: Image Denoising, Image Deblurring, NAFNet, PyTorch, OpenCV, Model Inference. AI Application: AI Agents, Model Context Protocol, Browser Automation, Machine Translation, Genetic Algorithm. Develop: Full-stack Web, Desktop Apps, Mobile &amp; Flutter Web, REST API &amp; Auth, Realtime Chat, Database Design, Full-text Search" />
