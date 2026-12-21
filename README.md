@@ -44,7 +44,7 @@
 <h3 align="center">📊 GitHub stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nvndy27&custom_title=m0narch%27s+GitHub+Stats&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nvndy27&cache_seconds=43200&custom_title=m0narch%27s+GitHub+Stats&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nvndy27&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
