@@ -1,4 +1,3 @@
-<h1 align="center">Hi, mình là Duy 👋</h1>
 <p align="center">Computer Science and Information · HUS - VNU · Hà Nội, Việt Nam</p>
 
 <p align="center">
